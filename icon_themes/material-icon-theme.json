@@ -727,6 +727,9 @@
         "mist": {
           "path": "./icons/mist.clone.svg"
         },
+        "nextflow": {
+          "path": "./icons/nextflow.svg"
+        },
         "dart_generated": {
           "path": "./icons/dart_generated.svg"
         },
@@ -777,6 +780,9 @@
         },
         "onnx": {
           "path": "./icons/onnx.svg"
+        },
+        "safetensors": {
+          "path": "./icons/safetensors.svg"
         },
         "javascript-map": {
           "path": "./icons/javascript-map.svg"
@@ -2020,6 +2026,12 @@
         "mrpack": {
           "path": "./icons/mrpack.svg"
         },
+        "zizmor": {
+          "path": "./icons/zizmor.svg"
+        },
+        "peg": {
+          "path": "./icons/peg.svg"
+        },
         "file": {
           "path": "./icons/file.svg"
         }
@@ -2029,6 +2041,26 @@
         "expanded": "./icons/folder-open.svg"
       },
       "named_directory_icons": {
+        "swift": {
+          "collapsed": "./icons/folder-swift.svg",
+          "expanded": "./icons/folder-swift-open.svg"
+        },
+        ".swift": {
+          "collapsed": "./icons/folder-swift.svg",
+          "expanded": "./icons/folder-swift-open.svg"
+        },
+        "_swift": {
+          "collapsed": "./icons/folder-swift.svg",
+          "expanded": "./icons/folder-swift-open.svg"
+        },
+        "-swift": {
+          "collapsed": "./icons/folder-swift.svg",
+          "expanded": "./icons/folder-swift-open.svg"
+        },
+        "__swift__": {
+          "collapsed": "./icons/folder-swift.svg",
+          "expanded": "./icons/folder-swift-open.svg"
+        },
         "rust": {
           "collapsed": "./icons/folder-rust.svg",
           "expanded": "./icons/folder-rust-open.svg"
@@ -2729,6 +2761,46 @@
           "collapsed": "./icons/folder-desktop.svg",
           "expanded": "./icons/folder-desktop-open.svg"
         },
+        "bluetooth": {
+          "collapsed": "./icons/folder-bluetooth.svg",
+          "expanded": "./icons/folder-bluetooth-open.svg"
+        },
+        ".bluetooth": {
+          "collapsed": "./icons/folder-bluetooth.svg",
+          "expanded": "./icons/folder-bluetooth-open.svg"
+        },
+        "_bluetooth": {
+          "collapsed": "./icons/folder-bluetooth.svg",
+          "expanded": "./icons/folder-bluetooth-open.svg"
+        },
+        "-bluetooth": {
+          "collapsed": "./icons/folder-bluetooth.svg",
+          "expanded": "./icons/folder-bluetooth-open.svg"
+        },
+        "__bluetooth__": {
+          "collapsed": "./icons/folder-bluetooth.svg",
+          "expanded": "./icons/folder-bluetooth-open.svg"
+        },
+        "ble": {
+          "collapsed": "./icons/folder-bluetooth.svg",
+          "expanded": "./icons/folder-bluetooth-open.svg"
+        },
+        ".ble": {
+          "collapsed": "./icons/folder-bluetooth.svg",
+          "expanded": "./icons/folder-bluetooth-open.svg"
+        },
+        "_ble": {
+          "collapsed": "./icons/folder-bluetooth.svg",
+          "expanded": "./icons/folder-bluetooth-open.svg"
+        },
+        "-ble": {
+          "collapsed": "./icons/folder-bluetooth.svg",
+          "expanded": "./icons/folder-bluetooth-open.svg"
+        },
+        "__ble__": {
+          "collapsed": "./icons/folder-bluetooth.svg",
+          "expanded": "./icons/folder-bluetooth-open.svg"
+        },
         "console": {
           "collapsed": "./icons/folder-console.svg",
           "expanded": "./icons/folder-console-open.svg"
@@ -3386,6 +3458,46 @@
           "expanded": "./icons/folder-images-open.svg"
         },
         "__textures__": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        "cam": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        ".cam": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        "_cam": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        "-cam": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        "__cam__": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        "camera": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        ".camera": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        "_camera": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        "-camera": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        "__camera__": {
           "collapsed": "./icons/folder-images.svg",
           "expanded": "./icons/folder-images-open.svg"
         },
@@ -6926,6 +7038,26 @@
           "expanded": "./icons/folder-database-open.svg"
         },
         "__sql__": {
+          "collapsed": "./icons/folder-database.svg",
+          "expanded": "./icons/folder-database-open.svg"
+        },
+        "storage": {
+          "collapsed": "./icons/folder-database.svg",
+          "expanded": "./icons/folder-database-open.svg"
+        },
+        ".storage": {
+          "collapsed": "./icons/folder-database.svg",
+          "expanded": "./icons/folder-database-open.svg"
+        },
+        "_storage": {
+          "collapsed": "./icons/folder-database.svg",
+          "expanded": "./icons/folder-database-open.svg"
+        },
+        "-storage": {
+          "collapsed": "./icons/folder-database.svg",
+          "expanded": "./icons/folder-database-open.svg"
+        },
+        "__storage__": {
           "collapsed": "./icons/folder-database.svg",
           "expanded": "./icons/folder-database-open.svg"
         },
@@ -20365,6 +20497,26 @@
           "collapsed": "./icons/folder-postman.svg",
           "expanded": "./icons/folder-postman-open.svg"
         },
+        "bruno": {
+          "collapsed": "./icons/folder-bruno.svg",
+          "expanded": "./icons/folder-bruno-open.svg"
+        },
+        ".bruno": {
+          "collapsed": "./icons/folder-bruno.svg",
+          "expanded": "./icons/folder-bruno-open.svg"
+        },
+        "_bruno": {
+          "collapsed": "./icons/folder-bruno.svg",
+          "expanded": "./icons/folder-bruno-open.svg"
+        },
+        "-bruno": {
+          "collapsed": "./icons/folder-bruno.svg",
+          "expanded": "./icons/folder-bruno-open.svg"
+        },
+        "__bruno__": {
+          "collapsed": "./icons/folder-bruno.svg",
+          "expanded": "./icons/folder-bruno-open.svg"
+        },
         "skill": {
           "collapsed": "./icons/folder-skills.svg",
           "expanded": "./icons/folder-skills-open.svg"
@@ -20797,6 +20949,7 @@
         "xpdl": "xml",
         "xul": "xml",
         "toml": "toml",
+        "tosd": "toml",
         "toon": "toon",
         "png": "image",
         "jpeg": "image",
@@ -20978,6 +21131,7 @@
         "vcl": "varnish",
         "pdb": "database",
         "sql": "database",
+        "sqlnb": "database",
         "pks": "database",
         "pkb": "database",
         "accdb": "database",
@@ -21334,7 +21488,6 @@
         "enc": "audio",
         "flac": "audio",
         "flp": "audio",
-        "gp": "audio",
         "gsm": "audio",
         "it": "audio",
         "m3u": "audio",
@@ -21407,7 +21560,7 @@
         "edn": "clojure",
         "groovy": "groovy",
         "gvy": "groovy",
-        "nf": "groovy",
+        "nf": "nextflow",
         "r": "r",
         "rmd": "r",
         "rhistory": "r",
@@ -21441,6 +21594,7 @@
         "cmx": "ocaml",
         "odin": "odin",
         "onnx": "onnx",
+        "safetensors": "safetensors",
         "js.map": "javascript-map",
         "mjs.map": "javascript-map",
         "cjs.map": "javascript-map",
@@ -22021,6 +22175,11 @@
         "epub": "epub",
         "reg": "regedit",
         "gnu": "gnuplot",
+        "gnuplot": "gnuplot",
+        "gp": "gnuplot",
+        "gpi": "gnuplot",
+        "plt": "gnuplot",
+        "plot": "gnuplot",
         "smk": "snakemake",
         "snakemake": "snakemake",
         "cpn": "coloredpetrinets",
@@ -22047,7 +22206,12 @@
         "skills.md": "skill",
         "instructions.md": "instructions",
         "instruction.md": "instructions",
-        "mrpack": "mrpack"
+        "mrpack": "mrpack",
+        "peg": "peg",
+        "cleanpeg": "peg",
+        "pegjs": "peg",
+        "pest": "peg",
+        "gram": "peg"
       },
       "file_stems": {
         ".pug-lintrc": "pug",
@@ -25606,6 +25770,10 @@
         ".ENV.TEST.LOCAL": "tune",
         ".env.test.LOCAL": "tune",
         ".ENV.TEST.local": "tune",
+        ".env.test.example": "tune",
+        ".ENV.TEST.EXAMPLE": "tune",
+        ".env.test.EXAMPLE": "tune",
+        ".ENV.TEST.example": "tune",
         ".env.uat": "tune",
         ".ENV.UAT": "tune",
         ".env.UAT": "tune",
@@ -27607,6 +27775,36 @@
         "vagrantfile": "vagrant",
         "VAGRANTFILE": "vagrant",
         "Vagrantfile": "vagrant",
+        "prisma7.config.js": "prisma",
+        "PRISMA7.CONFIG.JS": "prisma",
+        "prisma7.config.JS": "prisma",
+        "PRISMA7.CONFIG.js": "prisma",
+        "Prisma7.config.js": "prisma",
+        "prisma7.config.mjs": "prisma",
+        "PRISMA7.CONFIG.MJS": "prisma",
+        "prisma7.config.MJS": "prisma",
+        "PRISMA7.CONFIG.mjs": "prisma",
+        "Prisma7.config.mjs": "prisma",
+        "prisma7.config.cjs": "prisma",
+        "PRISMA7.CONFIG.CJS": "prisma",
+        "prisma7.config.CJS": "prisma",
+        "PRISMA7.CONFIG.cjs": "prisma",
+        "Prisma7.config.cjs": "prisma",
+        "prisma7.config.ts": "prisma",
+        "PRISMA7.CONFIG.TS": "prisma",
+        "prisma7.config.TS": "prisma",
+        "PRISMA7.CONFIG.ts": "prisma",
+        "Prisma7.config.ts": "prisma",
+        "prisma7.config.mts": "prisma",
+        "PRISMA7.CONFIG.MTS": "prisma",
+        "prisma7.config.MTS": "prisma",
+        "PRISMA7.CONFIG.mts": "prisma",
+        "Prisma7.config.mts": "prisma",
+        "prisma7.config.cts": "prisma",
+        "PRISMA7.CONFIG.CTS": "prisma",
+        "prisma7.config.CTS": "prisma",
+        "PRISMA7.CONFIG.cts": "prisma",
+        "Prisma7.config.cts": "prisma",
         "prisma.config.js": "prisma",
         "PRISMA.CONFIG.JS": "prisma",
         "prisma.config.JS": "prisma",
@@ -31182,6 +31380,8 @@
         "wrangler.JSONC": "wrangler",
         "WRANGLER.jsonc": "wrangler",
         "Wrangler.jsonc": "wrangler",
+        ".wranglerignore": "wrangler",
+        ".WRANGLERIGNORE": "wrangler",
         ".clinerules": "cline",
         ".CLINERULES": "cline",
         ".packshiprc": "packship",
@@ -31465,7 +31665,17 @@
         "AGENTS.MD": "agent",
         "agents.MD": "agent",
         "AGENTS.md": "agent",
-        "Agents.md": "agent"
+        "Agents.md": "agent",
+        "zizmor.yml": "zizmor",
+        "ZIZMOR.YML": "zizmor",
+        "zizmor.YML": "zizmor",
+        "ZIZMOR.yml": "zizmor",
+        "Zizmor.yml": "zizmor",
+        "zizmor.yaml": "zizmor",
+        "ZIZMOR.YAML": "zizmor",
+        "zizmor.YAML": "zizmor",
+        "ZIZMOR.yaml": "zizmor",
+        "Zizmor.yaml": "zizmor"
       }
     }
   ]
