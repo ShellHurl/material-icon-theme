@@ -490,6 +490,12 @@
         "instructions": {
           "path": "./icons/instructions.clone.svg"
         },
+        "mediawiki": {
+          "path": "./icons/mediawiki.svg"
+        },
+        "blood": {
+          "path": "./icons/blood.svg"
+        },
         "blink_light": {
           "path": "./icons/blink_light.svg"
         },
@@ -708,6 +714,9 @@
         },
         "lyric": {
           "path": "./icons/lyric.svg"
+        },
+        "umlet": {
+          "path": "./icons/umlet.svg"
         },
         "raml": {
           "path": "./icons/raml.svg"
@@ -1912,6 +1921,9 @@
         "subtitles": {
           "path": "./icons/subtitles.svg"
         },
+        "cloudflare": {
+          "path": "./icons/cloudflare.svg"
+        },
         "wrangler": {
           "path": "./icons/wrangler.svg"
         },
@@ -2031,6 +2043,9 @@
         },
         "peg": {
           "path": "./icons/peg.svg"
+        },
+        "js-beautify": {
+          "path": "./icons/js-beautify.svg"
         },
         "file": {
           "path": "./icons/file.svg"
@@ -3301,6 +3316,26 @@
           "collapsed": "./icons/folder-images.svg",
           "expanded": "./icons/folder-images-open.svg"
         },
+        "pix": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        ".pix": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        "_pix": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        "-pix": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
+        "__pix__": {
+          "collapsed": "./icons/folder-images.svg",
+          "expanded": "./icons/folder-images-open.svg"
+        },
         "picture": {
           "collapsed": "./icons/folder-images.svg",
           "expanded": "./icons/folder-images-open.svg"
@@ -3641,6 +3676,26 @@
           "collapsed": "./icons/folder-node.svg",
           "expanded": "./icons/folder-node-open.svg"
         },
+        "vite": {
+          "collapsed": "./icons/folder-vite.svg",
+          "expanded": "./icons/folder-vite-open.svg"
+        },
+        ".vite": {
+          "collapsed": "./icons/folder-vite.svg",
+          "expanded": "./icons/folder-vite-open.svg"
+        },
+        "_vite": {
+          "collapsed": "./icons/folder-vite.svg",
+          "expanded": "./icons/folder-vite-open.svg"
+        },
+        "-vite": {
+          "collapsed": "./icons/folder-vite.svg",
+          "expanded": "./icons/folder-vite-open.svg"
+        },
+        "__vite__": {
+          "collapsed": "./icons/folder-vite.svg",
+          "expanded": "./icons/folder-vite-open.svg"
+        },
         "js": {
           "collapsed": "./icons/folder-javascript.svg",
           "expanded": "./icons/folder-javascript-open.svg"
@@ -3738,6 +3793,26 @@
           "expanded": "./icons/folder-javascript-open.svg"
         },
         "__mjs__": {
+          "collapsed": "./icons/folder-javascript.svg",
+          "expanded": "./icons/folder-javascript-open.svg"
+        },
+        "amd": {
+          "collapsed": "./icons/folder-javascript.svg",
+          "expanded": "./icons/folder-javascript-open.svg"
+        },
+        ".amd": {
+          "collapsed": "./icons/folder-javascript.svg",
+          "expanded": "./icons/folder-javascript-open.svg"
+        },
+        "_amd": {
+          "collapsed": "./icons/folder-javascript.svg",
+          "expanded": "./icons/folder-javascript-open.svg"
+        },
+        "-amd": {
+          "collapsed": "./icons/folder-javascript.svg",
+          "expanded": "./icons/folder-javascript-open.svg"
+        },
+        "__amd__": {
           "collapsed": "./icons/folder-javascript.svg",
           "expanded": "./icons/folder-javascript-open.svg"
         },
@@ -21537,6 +21612,7 @@
         "gql": "graphql",
         "rs": "rust",
         "ron": "rust",
+        "uxf": "umlet",
         "raml": "raml",
         "xaml": "xaml",
         "hs": "haskell",
@@ -21790,6 +21866,7 @@
         "mo": "i18n",
         "lang": "i18n",
         "xlf": "i18n",
+        "xcstrings": "i18n",
         "wat": "webassembly",
         "wasm": "webassembly",
         "ipynb": "jupyter",
@@ -22211,7 +22288,10 @@
         "cleanpeg": "peg",
         "pegjs": "peg",
         "pest": "peg",
-        "gram": "peg"
+        "gram": "peg",
+        "mediawiki": "mediawiki",
+        "wikitext": "mediawiki",
+        "blood": "blood"
       },
       "file_stems": {
         ".pug-lintrc": "pug",
@@ -22238,8 +22318,6 @@
         "composer.LOCK": "json",
         "COMPOSER.lock": "json",
         "Composer.lock": "json",
-        ".jsbeautifyrc": "json",
-        ".JSBEAUTIFYRC": "json",
         ".esformatter": "json",
         ".ESFORMATTER": "json",
         "cdp.pid": "json",
@@ -27184,6 +27262,14 @@
         ".RENOVATERC.JSON": "renovate",
         ".renovaterc.JSON": "renovate",
         ".RENOVATERC.json": "renovate",
+        ".renovaterc.json5": "renovate",
+        ".RENOVATERC.JSON5": "renovate",
+        ".renovaterc.JSON5": "renovate",
+        ".RENOVATERC.json5": "renovate",
+        ".renovaterc.jsonc": "renovate",
+        ".RENOVATERC.JSONC": "renovate",
+        ".renovaterc.JSONC": "renovate",
+        ".RENOVATERC.jsonc": "renovate",
         "renovate-config.json": "renovate",
         "RENOVATE-CONFIG.JSON": "renovate",
         "renovate-config.JSON": "renovate",
@@ -27199,6 +27285,11 @@
         "renovate.JSON5": "renovate",
         "RENOVATE.json5": "renovate",
         "Renovate.json5": "renovate",
+        "renovate.jsonc": "renovate",
+        "RENOVATE.JSONC": "renovate",
+        "renovate.JSONC": "renovate",
+        "RENOVATE.jsonc": "renovate",
+        "Renovate.jsonc": "renovate",
         "apollo.config.js": "apollo",
         "APOLLO.CONFIG.JS": "apollo",
         "apollo.config.JS": "apollo",
@@ -31365,6 +31456,11 @@
         "xmake": "xmake",
         "XMAKE": "xmake",
         "Xmake": "xmake",
+        "cloudflare.config.ts": "cloudflare",
+        "CLOUDFLARE.CONFIG.TS": "cloudflare",
+        "cloudflare.config.TS": "cloudflare",
+        "CLOUDFLARE.CONFIG.ts": "cloudflare",
+        "Cloudflare.config.ts": "cloudflare",
         "wrangler.toml": "wrangler",
         "WRANGLER.TOML": "wrangler",
         "wrangler.TOML": "wrangler",
@@ -31675,7 +31771,12 @@
         "ZIZMOR.YAML": "zizmor",
         "zizmor.YAML": "zizmor",
         "ZIZMOR.yaml": "zizmor",
-        "Zizmor.yaml": "zizmor"
+        "Zizmor.yaml": "zizmor",
+        ".jsbeautifyrc": "js-beautify",
+        ".JSBEAUTIFYRC": "js-beautify",
+        "jsbeautifyrc": "js-beautify",
+        "JSBEAUTIFYRC": "js-beautify",
+        "Jsbeautifyrc": "js-beautify"
       }
     }
   ]
